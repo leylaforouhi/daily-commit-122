@@ -1,5 +1,5 @@
 
-def decimal_to_binary(number):
+def decimal_to_binary(numbe):
     return bin(number)[2:]
 
 if __name__ == "__main__":
